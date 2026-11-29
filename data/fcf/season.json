@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T10:54:25.716Z",
+  "fetchedAt": "2026-11-29T12:54:56.650Z",
   "groups": {
     "58162016": {
       "partidos": {
@@ -1211,8 +1211,8 @@
             "JORNADA": "10",
             "COMIENZO1": "2026-11-29T10:30:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. VALL D´HEBRON",
-            "GOLES_CASA": "3",
-            "GOLES_FUERA": "1",
+            "GOLES_CASA": "7",
+            "GOLES_FUERA": "2",
             "CODEQUIPO_CASA": "47012498",
             "CODCLUB_CASA": "15548283",
             "NOMBRE_CASA": "ESCOLA DE FUTBOL PREMIER BARCELONA B",
@@ -5063,8 +5063,8 @@
             "JORNADA": "11",
             "COMIENZO1": "2026-11-29T12:30:00",
             "CAMPO": "ESTADI MPAL. C.F.REUS ANNEX 1",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
+            "GOLES_CASA": "0",
+            "GOLES_FUERA": "0",
             "CODEQUIPO_CASA": "34786929",
             "CODCLUB_CASA": "34766344",
             "NOMBRE_CASA": "FUNDACIÓ P. F.BASE REUS A",
@@ -8410,8 +8410,8 @@
             "JORNADA": "9",
             "COMIENZO1": "2026-11-29T14:00:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. PUBILLA CASAS",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
+            "GOLES_CASA": "0",
+            "GOLES_FUERA": "0",
             "CODEQUIPO_CASA": "54313454",
             "CODCLUB_CASA": "40492704",
             "NOMBRE_CASA": "FUNDACIÓ ACADEMIA F. L'HOSPITALET  B",
