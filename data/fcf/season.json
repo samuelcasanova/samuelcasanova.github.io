@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T23:03:57.386Z",
+  "fetchedAt": "2026-12-01T11:07:06.203Z",
   "groups": {
     "58162016": {
       "partidos": {
@@ -1500,7 +1500,7 @@
           },
           {
             "JORNADA": "13",
-            "COMIENZO1": "2027-01-09T11:30:00",
+            "COMIENZO1": "2027-01-09T10:00:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. POMAR",
             "GOLES_CASA": null,
             "GOLES_FUERA": null,
@@ -4864,21 +4864,6 @@
           },
           {
             "JORNADA": "10",
-            "COMIENZO1": "2026-11-21T12:00:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. DE L´HOSPITALET LLOBREGAT",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "23093920",
-            "CODCLUB_CASA": "1218",
-            "NOMBRE_CASA": "L'HOSPITALET, CENTRE ESPORTS A",
-            "ESCUDO_CASA": "00100_0001106091_COLOR.png",
-            "CODEQUIPO_FUERA": "50599884",
-            "CODCLUB_FUERA": "40492715",
-            "NOMBRE_FUERA": "FUNDACIO PRIVADA ASSOC. ESP. PRAT  A",
-            "ESCUDO_FUERA": "00100_0001270584_Prat.png"
-          },
-          {
-            "JORNADA": "10",
             "COMIENZO1": "2026-11-21T13:00:00",
             "CAMPO": "CAMP DE FUTBOL CEM LA GUINEUETA",
             "GOLES_CASA": "3",
@@ -4951,6 +4936,21 @@
             "CODCLUB_FUERA": "1970",
             "NOMBRE_FUERA": "PREMIA DALT, C.D. A",
             "ESCUDO_FUERA": "00100_0000621266_premia200.png"
+          },
+          {
+            "JORNADA": "10",
+            "COMIENZO1": "2026-12-03T18:40:00",
+            "CAMPO": "CAMP DE FUTBOL CEM JULIO MÉNDEZ",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "50599884",
+            "CODCLUB_CASA": "40492715",
+            "NOMBRE_CASA": "FUNDACIO PRIVADA ASSOC. ESP. PRAT  A",
+            "ESCUDO_CASA": "00100_0001270584_Prat.png",
+            "CODEQUIPO_FUERA": "23093920",
+            "CODCLUB_FUERA": "1218",
+            "NOMBRE_FUERA": "L'HOSPITALET, CENTRE ESPORTS A",
+            "ESCUDO_FUERA": "00100_0001106091_COLOR.png"
           }
         ],
         "11": [
@@ -6694,21 +6694,6 @@
           },
           {
             "JORNADA": "25",
-            "COMIENZO1": "2027-04-10T10:30:00",
-            "CAMPO": "CAMP DE FUTBOL CEM JULIO MÉNDEZ",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "50599884",
-            "CODCLUB_CASA": "40492715",
-            "NOMBRE_CASA": "FUNDACIO PRIVADA ASSOC. ESP. PRAT  A",
-            "ESCUDO_CASA": "00100_0001270584_Prat.png",
-            "CODEQUIPO_FUERA": "23093920",
-            "CODCLUB_FUERA": "1218",
-            "NOMBRE_FUERA": "L'HOSPITALET, CENTRE ESPORTS A",
-            "ESCUDO_FUERA": "00100_0001106091_COLOR.png"
-          },
-          {
-            "JORNADA": "25",
             "COMIENZO1": "2027-04-10T11:15:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. L'ÀLIGA",
             "GOLES_CASA": null,
@@ -6751,6 +6736,21 @@
             "CODCLUB_FUERA": "1004",
             "NOMBRE_FUERA": "SABADELL F.C., C.E. A",
             "ESCUDO_FUERA": "00100_0001025828_escut_CES__1_.png"
+          },
+          {
+            "JORNADA": "25",
+            "COMIENZO1": "2027-04-10T12:00:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. DE L´HOSPITALET LLOBREGAT",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "23093920",
+            "CODCLUB_CASA": "1218",
+            "NOMBRE_CASA": "L'HOSPITALET, CENTRE ESPORTS A",
+            "ESCUDO_CASA": "00100_0001106091_COLOR.png",
+            "CODEQUIPO_FUERA": "50599884",
+            "CODCLUB_FUERA": "40492715",
+            "NOMBRE_FUERA": "FUNDACIO PRIVADA ASSOC. ESP. PRAT  A",
+            "ESCUDO_FUERA": "00100_0001270584_Prat.png"
           },
           {
             "JORNADA": "25",
