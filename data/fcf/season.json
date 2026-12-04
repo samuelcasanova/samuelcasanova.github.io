@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T05:24:04.946Z",
+  "fetchedAt": "2026-12-04T11:25:37.411Z",
   "groups": {
     "58162016": {
       "partidos": {
@@ -1256,21 +1256,6 @@
           },
           {
             "JORNADA": "11",
-            "COMIENZO1": "2026-12-12T11:15:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. POMAR",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "47010178",
-            "CODCLUB_CASA": "1321",
-            "NOMBRE_CASA": "POMAR, C.D. A",
-            "ESCUDO_CASA": "00100_0001176360_1321_Pomar.png",
-            "CODEQUIPO_FUERA": "47009286",
-            "CODCLUB_FUERA": "1241",
-            "NOMBRE_FUERA": "SANT GABRIEL, C.D. A",
-            "ESCUDO_FUERA": "00100_0000832660_santgabriel_200.png"
-          },
-          {
-            "JORNADA": "11",
             "COMIENZO1": "2026-12-12T11:55:00",
             "CAMPO": "CAMP DE FUTBOL CEM LA GUINEUETA",
             "GOLES_CASA": null,
@@ -1343,6 +1328,21 @@
             "CODCLUB_FUERA": "6399",
             "NOMBRE_FUERA": "CONGRÉS CLUB ESP. A",
             "ESCUDO_FUERA": "00100_0001268552_congres.png"
+          },
+          {
+            "JORNADA": "11",
+            "COMIENZO1": "2026-12-13T11:40:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. POMAR",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "47010178",
+            "CODCLUB_CASA": "1321",
+            "NOMBRE_CASA": "POMAR, C.D. A",
+            "ESCUDO_CASA": "00100_0001176360_1321_Pomar.png",
+            "CODEQUIPO_FUERA": "47009286",
+            "CODCLUB_FUERA": "1241",
+            "NOMBRE_FUERA": "SANT GABRIEL, C.D. A",
+            "ESCUDO_FUERA": "00100_0000832660_santgabriel_200.png"
           }
         ],
         "12": [
