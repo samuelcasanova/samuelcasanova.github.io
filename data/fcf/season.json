@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T13:26:09.934Z",
+  "fetchedAt": "2026-12-04T15:26:41.253Z",
   "groups": {
     "58162016": {
       "partidos": {
@@ -1271,21 +1271,6 @@
           },
           {
             "JORNADA": "11",
-            "COMIENZO1": "2026-12-12T12:15:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. POBLENOU-AGAPITO FERNÁNDEZ",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "47007584",
-            "CODCLUB_CASA": "6237",
-            "NOMBRE_CASA": "VILA OLIMPICA CLUB ESP. A",
-            "ESCUDO_CASA": "00100_0000586311_cevo_200x200.png",
-            "CODEQUIPO_FUERA": "50600424",
-            "CODCLUB_FUERA": "1049",
-            "NOMBRE_FUERA": "HORTA, U.AT. C",
-            "ESCUDO_FUERA": "00100_0000959029_1049_HortaUAT_200.png"
-          },
-          {
-            "JORNADA": "11",
             "COMIENZO1": "2026-12-12T12:30:00",
             "CAMPO": "CAMP DE FUTBOL CEM FORT-PIENC",
             "GOLES_CASA": null,
@@ -1298,6 +1283,21 @@
             "CODCLUB_FUERA": "1218",
             "NOMBRE_FUERA": "L'HOSPITALET, CENTRE ESPORTS B",
             "ESCUDO_FUERA": "00100_0001106091_COLOR.png"
+          },
+          {
+            "JORNADA": "11",
+            "COMIENZO1": "2026-12-12T12:30:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. POBLENOU-AGAPITO FERNÁNDEZ",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "47007584",
+            "CODCLUB_CASA": "6237",
+            "NOMBRE_CASA": "VILA OLIMPICA CLUB ESP. A",
+            "ESCUDO_CASA": "00100_0000586311_cevo_200x200.png",
+            "CODEQUIPO_FUERA": "50600424",
+            "CODCLUB_FUERA": "1049",
+            "NOMBRE_FUERA": "HORTA, U.AT. C",
+            "ESCUDO_FUERA": "00100_0000959029_1049_HortaUAT_200.png"
           },
           {
             "JORNADA": "11",
@@ -5093,21 +5093,6 @@
           },
           {
             "JORNADA": "12",
-            "COMIENZO1": "2026-12-12T10:00:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. DE TORELLÓ",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "40211",
-            "CODCLUB_CASA": "1034",
-            "NOMBRE_CASA": "TORELLO, C.F. A",
-            "ESCUDO_CASA": "00100_0000651415_torello_200x200.png",
-            "CODEQUIPO_FUERA": "18497045",
-            "CODCLUB_FUERA": "1336",
-            "NOMBRE_FUERA": "VILADECANS U.D. A",
-            "ESCUDO_FUERA": "00100_0001107661_escudo_UDV.png"
-          },
-          {
-            "JORNADA": "12",
             "COMIENZO1": "2026-12-12T11:00:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. TORRES DE PALAU",
             "GOLES_CASA": null,
@@ -5120,6 +5105,21 @@
             "CODCLUB_FUERA": "1970",
             "NOMBRE_FUERA": "PREMIA DALT, C.D. A",
             "ESCUDO_FUERA": "00100_0000621266_premia200.png"
+          },
+          {
+            "JORNADA": "12",
+            "COMIENZO1": "2026-12-12T12:00:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. DE TORELLÓ",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "40211",
+            "CODCLUB_CASA": "1034",
+            "NOMBRE_CASA": "TORELLO, C.F. A",
+            "ESCUDO_CASA": "00100_0000651415_torello_200x200.png",
+            "CODEQUIPO_FUERA": "18497045",
+            "CODCLUB_FUERA": "1336",
+            "NOMBRE_FUERA": "VILADECANS U.D. A",
+            "ESCUDO_FUERA": "00100_0001107661_escudo_UDV.png"
           },
           {
             "JORNADA": "12",
@@ -5216,21 +5216,6 @@
           {
             "JORNADA": "13",
             "COMIENZO1": "2026-12-19T10:30:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT PERE I SANT PAU",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "51647896",
-            "CODCLUB_CASA": "3360",
-            "NOMBRE_CASA": "ESCUELA F.SAN PEDRO SAN PABLO A",
-            "ESCUDO_CASA": "00100_0000000582_ESCUT_SANT_PERE_I_SANT_PAU.png",
-            "CODEQUIPO_FUERA": "54319983",
-            "CODCLUB_FUERA": "6390",
-            "NOMBRE_FUERA": "ESCOLA ESPORTIVA GUINEUETA C.F A",
-            "ESCUDO_FUERA": "00100_0000663994_guineueta_200x200.png"
-          },
-          {
-            "JORNADA": "13",
-            "COMIENZO1": "2026-12-19T10:30:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. DE VILADECANS",
             "GOLES_CASA": null,
             "GOLES_FUERA": null,
@@ -5242,6 +5227,21 @@
             "CODCLUB_FUERA": "28312719",
             "NOMBRE_FUERA": "WOMEN'S SOCCER SCHOOL A",
             "ESCUDO_FUERA": "00100_0000486044_WOMEN_S_SOCCER_SCHOOL_copia.png"
+          },
+          {
+            "JORNADA": "13",
+            "COMIENZO1": "2026-12-19T10:30:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. DE SANT PERE I SANT PAU",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "51647896",
+            "CODCLUB_CASA": "3360",
+            "NOMBRE_CASA": "ESCUELA F.SAN PEDRO SAN PABLO A",
+            "ESCUDO_CASA": "00100_0000000582_ESCUT_SANT_PERE_I_SANT_PAU.png",
+            "CODEQUIPO_FUERA": "54319983",
+            "CODCLUB_FUERA": "6390",
+            "NOMBRE_FUERA": "ESCOLA ESPORTIVA GUINEUETA C.F A",
+            "ESCUDO_FUERA": "00100_0000663994_guineueta_200x200.png"
           },
           {
             "JORNADA": "13",
@@ -8440,21 +8440,6 @@
           },
           {
             "JORNADA": "10",
-            "COMIENZO1": "2026-12-12T14:40:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. TEIXONERA",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "55055874",
-            "CODCLUB_CASA": "40493342",
-            "NOMBRE_CASA": "ESCOLA DE FUTBOL STOITCHKOV-RACING SARRIA  B",
-            "ESCUDO_CASA": "00100_0000956161_6593_EscoladeFutbolStoitchkovRacingSarria_200.png",
-            "CODEQUIPO_FUERA": "54312654",
-            "CODCLUB_FUERA": "6385",
-            "NOMBRE_FUERA": "DIAGONAL CLUB ESP. B",
-            "ESCUDO_FUERA": "00100_0000484899_DIAGONAL_CLUB_ESPORTIU_copia.png"
-          },
-          {
-            "JORNADA": "10",
             "COMIENZO1": "2026-12-12T15:30:00",
             "CAMPO": "CAMP DE FUTBOL CEM MUNDET (1)",
             "GOLES_CASA": null,
@@ -8467,6 +8452,21 @@
             "CODCLUB_FUERA": "40492704",
             "NOMBRE_FUERA": "FUNDACIÓ ACADEMIA F. L'HOSPITALET  B",
             "ESCUDO_FUERA": "00100_0001421644_faflh.png"
+          },
+          {
+            "JORNADA": "10",
+            "COMIENZO1": "2026-12-12T16:15:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. TEIXONERA",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "55055874",
+            "CODCLUB_CASA": "40493342",
+            "NOMBRE_CASA": "ESCOLA DE FUTBOL STOITCHKOV-RACING SARRIA  B",
+            "ESCUDO_CASA": "00100_0000956161_6593_EscoladeFutbolStoitchkovRacingSarria_200.png",
+            "CODEQUIPO_FUERA": "54312654",
+            "CODCLUB_FUERA": "6385",
+            "NOMBRE_FUERA": "DIAGONAL CLUB ESP. B",
+            "ESCUDO_FUERA": "00100_0000484899_DIAGONAL_CLUB_ESPORTIU_copia.png"
           },
           {
             "JORNADA": "10",
@@ -10269,7 +10269,7 @@
         },
         {
           "value": "55055874",
-          "label": "ESCOLA DE FUTBOL STOITCHKOV-RACING SARRIA  B"
+          "label": "ESCOLA DE FUTBOL STOITCHKOV-RACING SARRIA B"
         },
         {
           "value": "55248013",
@@ -10281,7 +10281,7 @@
         },
         {
           "value": "54313454",
-          "label": "FUNDACIÓ ACADEMIA F. L'HOSPITALET  B"
+          "label": "FUNDACIÓ ACADEMIA F. L'HOSPITALET B"
         },
         {
           "value": "55285102",
@@ -10293,7 +10293,7 @@
         },
         {
           "value": "58457830",
-          "label": "TARR, ASSOC.ESP.  A"
+          "label": "TARR, ASSOC.ESP. A"
         }
       ]
     }
