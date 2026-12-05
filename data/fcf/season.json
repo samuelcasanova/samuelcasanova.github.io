@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T11:32:00.914Z",
+  "fetchedAt": "2026-12-05T15:33:02.658Z",
   "groups": {
     "58162016": {
       "partidos": {
@@ -8455,21 +8455,6 @@
           },
           {
             "JORNADA": "10",
-            "COMIENZO1": "2026-12-12T19:45:00",
-            "CAMPO": "CAMP DE FUTBOL MPAL. VALL D´HEBRON",
-            "GOLES_CASA": null,
-            "GOLES_FUERA": null,
-            "CODEQUIPO_CASA": "54313684",
-            "CODCLUB_CASA": "15548283",
-            "NOMBRE_CASA": "ESCOLA DE FUTBOL PREMIER BARCELONA D",
-            "ESCUDO_CASA": "00100_0000754057_premierbcn_200x200.png",
-            "CODEQUIPO_FUERA": "54304710",
-            "CODCLUB_FUERA": "6054",
-            "NOMBRE_FUERA": "APA POBLE SEC, CE. B",
-            "ESCUDO_FUERA": "00100_0001170981_escut_apa_net.png"
-          },
-          {
-            "JORNADA": "10",
             "COMIENZO1": "2026-12-13T09:00:00",
             "CAMPO": "CAMP DE FUTBOL MPAL. CAN BUXERES",
             "GOLES_CASA": null,
@@ -8482,6 +8467,21 @@
             "CODCLUB_FUERA": "2670",
             "NOMBRE_FUERA": "ESCOLA COLLBLANC-TORRASSA,C.E B",
             "ESCUDO_FUERA": "00100_0000003500_images.png"
+          },
+          {
+            "JORNADA": "10",
+            "COMIENZO1": "2026-12-13T12:00:00",
+            "CAMPO": "CAMP DE FUTBOL MPAL. VALL D´HEBRON",
+            "GOLES_CASA": null,
+            "GOLES_FUERA": null,
+            "CODEQUIPO_CASA": "54313684",
+            "CODCLUB_CASA": "15548283",
+            "NOMBRE_CASA": "ESCOLA DE FUTBOL PREMIER BARCELONA D",
+            "ESCUDO_CASA": "00100_0000754057_premierbcn_200x200.png",
+            "CODEQUIPO_FUERA": "54304710",
+            "CODCLUB_FUERA": "6054",
+            "NOMBRE_FUERA": "APA POBLE SEC, CE. B",
+            "ESCUDO_FUERA": "00100_0001170981_escut_apa_net.png"
           },
           {
             "JORNADA": "10",
