@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T19:34:05.052Z",
+  "fetchedAt": "2026-12-05T23:35:08.454Z",
   "groups": {
     "58162016": {
       "partidos": {
@@ -1226,7 +1226,7 @@
         "11": [
           {
             "JORNADA": "11",
-            "COMIENZO1": "2026-12-12T08:45:00",
+            "COMIENZO1": "2026-12-12T10:30:00",
             "CAMPO": "CAMP DE FUTBOL CEM CAN DRAGO",
             "GOLES_CASA": null,
             "GOLES_FUERA": null,
